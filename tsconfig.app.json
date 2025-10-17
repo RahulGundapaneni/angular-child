@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./out-tsc/app",
+    "types": []
+  },
+  "files": [
+    "src/main.ts",
+    "src/bootstrap.ts",
+    "src/mfe-entry.ts"
+  ],
+  "include": [
+    "src/**/*.d.ts"
+  ]
+}

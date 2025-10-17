@@ -1,0 +1,8 @@
+<section class="widget">
+  <ng-container *ngIf="customerId(); else noSelection">
+    <p class="customer">Customer ID: <strong>{{ customerId() }}</strong></p>
+  </ng-container>
+  <ng-template #noSelection>
+    <p class="customer muted">No customer selected.</p>
+  </ng-template>
+</section>
